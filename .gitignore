@@ -1,0 +1,17 @@
+# macOS metadata
+.DS_Store
+
+# Raw source clips, frames, and archives (not used by the built site)
+untitled folder/
+*.zip
+/26831A0467.mp4
+/c2.mp4
+/c3.mp4
+/cc1.mp4
+/E1.tiff
+/E2.tiff
+/Unknown.png
+/aeroplane.png
+/k2.png
+/k3.png
+/k4.png
